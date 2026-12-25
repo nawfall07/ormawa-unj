@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Platform informasi organisasi kemahasiswaan (Ormawa) Universitas Negeri Jakarta. Temukan Ormawa sesuai minat, jadwal, dan program kerja.">
+    <title>Beranda — Ormawa UNJ</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='sans-serif' font-weight='bold' fill='%231F4E9C'>U</text></svg>">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@4.5.10/400.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@4.5.10/500.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@4.5.10/600.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@4.5.10/700.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo" aria-label="Beranda Ormawa UNJ">
+                <span class="logo-badge" aria-hidden="true">U</span>
+                <span class="logo-text">Ormawa<span class="logo-accent">UNJ</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Navigasi utama">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Beranda</a></li>
+                    <li><a href="jelajah.html" class="nav-link">Jelajah</a></li>
+                    <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-inner">
+                <p class="hero-badge"><i class="bi bi-stars" aria-hidden="true"></i> Pencarian Informasi Ormawa UNJ</p>
+                <h1 id="hero-title">Temukan Organisasi Kemahasiswaan UNJ Sesuai Minatmu</h1>
+                <p class="hero-sub">Jelajahi berbagai Ormawa tingkat universitas dan fakultas di Universitas Negeri
+                    Jakarta. Pelajari kegiatan, program kerja, rekam jejak, dan komitmen waktu dalam satu tempat.</p>
+
+                <form class="search-box" action="jelajah.html" method="get" role="search" aria-label="Cari Ormawa">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                    <label for="hero-search" class="sr-only">Cari organisasi</label>
+                    <input type="text" id="hero-search" name="q"
+                        placeholder="Cari organisasi, minat, atau kata kunci...">
+                    <button type="submit" class="search-btn">Cari</button>
+                </form>
+
+                <ul class="hero-stats" aria-label="Statistik Ormawa">
+                    <li class="stat"><span class="stat-num">42</span><span class="stat-label">Ormawa Terdaftar</span>
+                    </li>
+                    <li class="stat"><span class="stat-num">8</span><span class="stat-label">Kategori Minat</span></li>
+                    <li class="stat"><span class="stat-num">8</span><span class="stat-label">Fakultas</span></li>
+                </ul>
+            </div>
+        </section>
+        <section class="page-section categories" aria-labelledby="kategori-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Kategori Minat</span>
+                    <h2 id="kategori-title" class="section-title">Mulai dari Minatmu</h2>
+                    <p class="section-desc">Pilih kategori yang paling sesuai dengan dirimu.</p>
+                </div>
+                <div class="cat-grid">
+                    <a href="jelajah.html?kategori=Seni%20dan%20Budaya" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-palette" aria-hidden="true"></i></span>
+                        <h3>Seni dan Budaya</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">5 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Olahraga" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-trophy" aria-hidden="true"></i></span>
+                        <h3>Olahraga</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">3 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Keilmuan%20dan%20Teknologi" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+                        <h3>Keilmuan dan Teknologi</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">6 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Media%20dan%20Kreatif" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-camera-reels" aria-hidden="true"></i></span>
+                        <h3>Media dan Kreatif</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">6 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Kewirausahaan%20dan%20Bisnis" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></span>
+                        <h3>Kewirausahaan dan Bisnis</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">5 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Sosial%20dan%20Kemanusiaan" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-heart" aria-hidden="true"></i></span>
+                        <h3>Sosial dan Kemanusiaan</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">6 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Keagamaan" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-book" aria-hidden="true"></i></span>
+                        <h3>Keagamaan</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">5 Ormawa →</span>
+                    </a>
+                    <a href="jelajah.html?kategori=Alam%20dan%20Kepemimpinan" class="cat-card">
+                        <span class="cat-icon"><i class="bi bi-tree" aria-hidden="true"></i></span>
+                        <h3>Alam dan Kepemimpinan</h3>
+                        <p>Temukan organisasi di bidang ini.</p>
+                        <span class="cat-count">4 Ormawa →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="page-section" aria-labelledby="unggulan-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Pilihan</span>
+                    <h2 id="unggulan-title" class="section-title">Ormawa Tingkat Universitas</h2>
+                    <p class="section-desc">Beberapa Ormawa yang tersedia.</p>
+                </div>
+
+                <div class="ormawa-grid">
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">U</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">UKM UNJ</h3>
+                                <p class="card-category">Seni dan Budaya</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Wadah pengembangan bakat seni musik, tari, dan teater.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail UKM UNJ">Lihat detail</a>
+                        </footer>
+                    </article>
+
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">D</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">DIDAKTIKA</h3>
+                                <p class="card-category">Media dan Kreatif</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Unit kegiatan yang menjadi corong aspirasi mahasiswa melalui
+                            tulisan.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail Didaktika">Lihat detail</a>
+                        </footer>
+                    </article>
+
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">U</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">UKO UNJ</h3>
+                                <p class="card-category">Olahraga</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Unit kegiatan olahraga untuk berbagai cabang.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail UKO UNJ">Lihat detail</a>
+                        </footer>
+                    </article>
+
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">K</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">KPM UNJ</h3>
+                                <p class="card-category">Keilmuan dan Teknologi</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Wadah penelitian dan pengembangan ilmiah.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail KPM UNJ">Lihat detail</a>
+                        </footer>
+                    </article>
+
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">L</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">LDKS UNJ</h3>
+                                <p class="card-category">Keagamaan</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Wadah dalam berdakwah mengenai ajaran Islam di lingkungan UNJ.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail LDKS UNJ">Lihat detail</a>
+                        </footer>
+                    </article>
+
+                    <article class="card">
+                        <header class="card-header">
+                            <span class="card-logo-wrap"><span class="card-logo-placeholder">R</span></span>
+                            <div class="card-title-group">
+                                <h3 class="card-name">ROBOTIC</h3>
+                                <p class="card-category">Keilmuan dan Teknologi</p>
+                                <p class="card-level">Universitas</p>
+                            </div>
+                        </header>
+                        <p class="card-description">Unit kegiatan yang berfokus dalam bidang robotika dan teknologi.</p>
+                        <footer class="card-footer">
+                            <span class="card-dummy-tag">Data contoh</span>
+                            <a href="detail.html" class="card-btn" aria-label="Lihat detail Robotic">Lihat detail</a>
+                        </footer>
+                    </article>
+                </div>
+
+                <p class="center-cta"><a href="jelajah.html" class="btn-secondary">Jelajahi lebih banyak →</a></p>
+            </div>
+        </section>
+        <section class="page-section how-to" aria-labelledby="panduan-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Panduan</span>
+                    <h2 id="panduan-title" class="section-title">Cara Menggunakan</h2>
+                </div>
+                <ol class="how-to-grid">
+                    <li class="how-to-card">
+                        <span class="how-to-num">1</span>
+                        <h3>Cari</h3>
+                        <p>Gunakan kolom pencarian atau pilih kategori minat di Beranda.</p>
+                    </li>
+                    <li class="how-to-card">
+                        <span class="how-to-num">2</span>
+                        <h3>Pelajari</h3>
+                        <p>Buka detail Ormawa untuk melihat komitmen waktu, program kerja, dan rekam jejak.</p>
+                    </li>
+                    <li class="how-to-card">
+                        <span class="how-to-num">3</span>
+                        <h3>Daftar</h3>
+                        <p>Ikuti tautan resmi pada bagian "Cara Daftar" untuk mendaftar.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-badge" aria-hidden="true">U</span>
+                        <span class="logo-text">Ormawa<span class="logo-accent">UNJ</span></span>
+                    </div>
+                    <p>Proyek mahasiswa untuk mengumpulkan informasi organisasi kemahasiswaan Universitas Negeri
+                        Jakarta.</p>
+                </div>
+                <nav class="footer-col" aria-label="Navigasi footer">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="jelajah.html">Jelajah</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-label="Kategori footer">
+                    <h4>Kategori</h4>
+                    <ul>
+                        <li><a href="jelajah.html?kategori=Seni%20dan%20Budaya">Seni dan Budaya</a></li>
+                        <li><a href="jelajah.html?kategori=Olahraga">Olahraga</a></li>
+                        <li><a href="jelajah.html?kategori=Keilmuan%20dan%20Teknologi">Keilmuan &amp; Teknologi</a></li>
+                        <li><a href="jelajah.html?kategori=Sosial%20dan%20Kemanusiaan">Sosial &amp; Kemanusiaan</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-label="Informasi footer">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="tentang.html">Tentang &amp; Sumber Data</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <time datetime="2026">2026</time> Ormawa UNJ — Kelompok 5 PTIK Fakultas Teknik Universitas
+                    Negeri Jakarta</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
